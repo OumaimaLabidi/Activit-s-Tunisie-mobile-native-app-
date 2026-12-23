@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary (Dark) -->
+    <color name="primary">#76DBB1</color>
+    <color name="on_primary">#003826</color>
+    <color name="primary_container">#00523A</color>
+    <color name="on_primary_container">#D0F8E6</color>
+
+    <!-- Brand Secondary (Dark) -->
+    <color name="secondary">#FFB58E</color>
+    <color name="on_secondary">#4D1600</color>
+    <color name="secondary_container">#6F2D06</color>
+    <color name="on_secondary_container">#FFDCC9</color>
+
+    <!-- Brand Tertiary / Accent (Dark) -->
+    <color name="tertiary">#ADC6FF</color>
+    <color name="on_tertiary">#002E69</color>
+    <color name="tertiary_container">#004493</color>
+    <color name="on_tertiary_container">#D8E2FF</color>
+
+    <!-- Backgrounds & Surfaces (Dark) -->
+    <color name="background">#101412</color>
+    <color name="on_background">#E1E3E0</color>
+    <color name="surface">#1A1E1C</color>
+    <color name="on_surface">#E1E3E0</color>
+    <color name="surface_variant">#414945</color>
+    <color name="on_surface_variant">#C1C8C4</color>
+    <color name="outline">#8B938E</color>
+    <color name="outline_variant">#414945</color>
+
+    <!-- Status Badges (Dark) -->
+    <color name="status_publiee">#81C784</color>
+    <color name="status_brouillon">#B0BEC5</color>
+    <color name="status_complete">#FFB74D</color>
+    <color name="status_terminee">#9FA8DA</color>
+    <color name="status_annulee">#E57373</color>
+    <color name="badge_gratuit">#81C784</color>
+    <color name="badge_payant">#64B5F6</color>
+
+    <!-- Generic & Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#E1E3E0</color>
+    <color name="text_secondary">#A1A8A4</color>
+    <color name="card_stroke">#2C322F</color>
+    <color name="divider">#2C322F</color>
+
+    <!-- Shimmer / Skeleton -->
+    <color name="skeleton_bg">#2A2F2D</color>
+</resources>

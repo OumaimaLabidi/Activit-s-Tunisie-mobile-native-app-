@@ -1,0 +1,124 @@
+<resources>
+    <string name="app_name">Activités Tunisie</string>
+    <string name="app_tagline">Découvrez et organisez des activités en Tunisie</string>
+
+    <!-- Navigation Bottom items -->
+    <string name="nav_catalogue">Catalogue</string>
+    <string name="nav_favoris">Favoris</string>
+    <string name="nav_reservations">Mes Réservations</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profil">Profil</string>
+    <string name="nav_dashboard">Tableau de bord</string>
+    <string name="nav_mes_activites">Mes Activités</string>
+
+    <!-- Auth -->
+    <string name="title_login">Connexion</string>
+    <string name="title_register">Inscription</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_logout">Déconnexion</string>
+    <string name="role_participant">Participant</string>
+    <string name="role_organisateur">Organisateur</string>
+    <string name="email">E-mail</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="full_name">Nom complet</string>
+    <string name="phone">Téléphone</string>
+    <string name="org_name">Nom de l\'organisation</string>
+    <string name="org_type">Type d\'organisation</string>
+    <string name="org_email">E-mail professionnel</string>
+    <string name="org_phone">Téléphone professionnel</string>
+    <string name="org_address">Adresse professionnelle</string>
+    <string name="gouvernorat">Gouvernorat</string>
+    <string name="delegation">Délégation</string>
+    <string name="no_account">Pas encore de compte ? S\'inscrire</string>
+    <string name="already_account">Déjà un compte ? Se connecter</string>
+
+    <!-- Catalogue & Filters -->
+    <string name="search_hint">Rechercher une activité, formation, lieu…</string>
+    <string name="all_categories">Toutes les catégories</string>
+    <string name="filters_title">Filtres de recherche</string>
+    <string name="filter_price">Prix</string>
+    <string name="filter_all_prices">Tous les prix</string>
+    <string name="filter_free">Gratuit</string>
+    <string name="filter_paid">Payant</string>
+    <string name="filter_format">Format</string>
+    <string name="filter_all_formats">Tous les formats</string>
+    <string name="filter_presentiel">Présentiel</string>
+    <string name="filter_en_ligne">En ligne</string>
+    <string name="filter_hybride">Hybride</string>
+    <string name="filter_period">Période</string>
+    <string name="filter_today">Aujourd\'hui</string>
+    <string name="filter_week">Cette semaine</string>
+    <string name="filter_around_me">Autour de moi (GPS)</string>
+    <string name="filter_radius">Rayon : %1$d km</string>
+    <string name="filter_available_only">Places disponibles uniquement</string>
+    <string name="sort_by">Trier par</string>
+    <string name="sort_date">Date de début</string>
+    <string name="sort_distance">Distance</string>
+    <string name="sort_price">Prix</string>
+    <string name="btn_apply_filters">Appliquer les filtres</string>
+    <string name="btn_reset_filters">Réinitialiser</string>
+    <string name="activities_found">%1$d activité(s) trouvée(s)</string>
+
+    <!-- Common Actions & Feedback -->
+    <string name="btn_retry">Réessayer</string>
+    <string name="loading">Chargement…</string>
+    <string name="empty_catalogue">Aucune activité trouvée</string>
+    <string name="empty_favoris">Aucun favori pour l\'instant</string>
+    <string name="empty_reservations">Aucune réservation pour l\'instant</string>
+    <string name="empty_notifications">Aucune notification</string>
+    <string name="offline_banner">Mode hors ligne. Dernière synchro : %1$s</string>
+    <string name="syncing">Synchronisation en cours…</string>
+
+    <!-- Detail Screen -->
+    <string name="btn_reserve">S\'inscrire</string>
+    <string name="btn_cancel_reservation">Annuler ma réservation</string>
+    <string name="places_count">%1$d places disponibles sur %2$d</string>
+    <string name="starts_in">Début dans %1$s</string>
+    <string name="started">Activité en cours ou passée</string>
+    <string name="action_call">Appeler</string>
+    <string name="action_email">Envoyer e-mail</string>
+    <string name="action_directions">Itinéraire</string>
+    <string name="action_online_link">Rejoindre en ligne</string>
+    <string name="action_share">Partager</string>
+    <string name="select_places">Nombre de places :</string>
+
+    <!-- Organizer Space -->
+    <string name="org_dashboard_title">Tableau de Bord Organisateur</string>
+    <string name="stat_published">Publiées</string>
+    <string name="stat_upcoming">À venir</string>
+    <string name="stat_finished">Terminées</string>
+    <string name="stat_full">Complètes</string>
+    <string name="stat_reserved_places">Places réservées</string>
+    <string name="stat_available_places">Places disponibles</string>
+    <string name="stat_inscriptions">Total inscriptions</string>
+    <string name="btn_create_activity">Créer une activité</string>
+    <string name="fill_rate">Taux de remplissage : %1$d%%</string>
+
+    <!-- Activity Form -->
+    <string name="title_create_activity">Publier une activité</string>
+    <string name="title_edit_activity">Modifier l\'activité</string>
+    <string name="activity_title">Titre de l\'activité</string>
+    <string name="activity_desc">Description détaillée</string>
+    <string name="activity_start_date">Date de début</string>
+    <string name="activity_end_date">Date de fin</string>
+    <string name="activity_start_time">Heure de début</string>
+    <string name="activity_duration">Durée (heures)</string>
+    <string name="activity_price">Prix (DT)</string>
+    <string name="activity_capacity">Capacité totale (places)</string>
+    <string name="activity_payment_terms">Modalité de paiement</string>
+    <string name="activity_image_url">URL de l\'image d\'illustration</string>
+    <string name="btn_save_draft">Enregistrer en brouillon</string>
+    <string name="btn_publish">Publier l\'activité</string>
+
+    <!-- Participants list -->
+    <string name="participants_title">Inscrits à l\'activité</string>
+    <string name="payment_status">Paiement :</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Administration</string>
+    <string name="admin_add_category">Ajouter une catégorie</string>
+    <string name="cat_name">Nom de la catégorie</string>
+    <string name="cat_desc">Description (optionnelle)</string>
+</resources>
